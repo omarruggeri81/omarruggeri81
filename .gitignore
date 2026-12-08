@@ -1,0 +1,12 @@
+# Local secrets — never commit
+.env
+.env.local
+*.pem
+*.key
+
+# Browser automation artifacts
+.playwright-mcp/
+*.png
+*.jpg
+*.webm
+*.mp4
